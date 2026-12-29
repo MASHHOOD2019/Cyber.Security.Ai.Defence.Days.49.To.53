@@ -53,6 +53,34 @@ cd day-50-injection-firewall
 python3 -m unittest -v
 ```
 
+## Day 51 - Agent Tool-Call Policy Gateway (Excessive Agency)
+
+[`day-51-agent-tool-gateway/`](day-51-agent-tool-gateway/) - excessive
+agency is LLM06 in the OWASP Top 10 for LLM Applications (2025): an agent
+with too many tools, too much permission, or too much autonomy takes a
+damaging action from manipulated output. The fix is not a smarter prompt;
+it is a policy gateway in ordinary code between the model and every tool.
+Sources: https://dev.to/wendelas/your-ai-agent-has-too-much-access-1gck and
+https://docs.bytehide.com/products/code/sast/owasp/llm06-2025
+
+Design: per-task tool allowlist (anything unlisted fails closed),
+identity and tenant taken only from the session with owner fields stripped
+recursively from model-supplied arguments, high-impact tools requiring a
+human approval token bound to the exact call fingerprint with expiry and
+single use, an exact-host egress allowlist that blocks lookalike
+subdomains and metadata addresses, sliding-window rate limits, a
+per-session action budget, argument schema validation, and an audit log
+of every decision with a stable reason code (raw arguments never logged).
+
+13 unit tests pass.
+
+![Day 51 actual test output](docs/screenshots/day-51-output.svg)
+
+```bash
+cd day-51-agent-tool-gateway
+python3 -m unittest -v
+```
+
 ## Contributors
 
 - **Mashhood Ali** ([@MASHHOOD2019](https://github.com/MASHHOOD2019)) - author and maintainer.

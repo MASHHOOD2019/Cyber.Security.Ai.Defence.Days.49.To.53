@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="405" viewBox="0 0 980 405"><rect width="980" height="405" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 51 - Cyber.Security.Ai.Defence.Days.49.To.53 - actual test output</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">test_allowed_low_impact_call_executes (test_gateway.GatewayTest.test_allowed_low_impact_call_executes) ... ok</text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">test_approval_bound_to_exact_call (test_gateway.GatewayTest.test_approval_bound_to_exact_call) ... ok</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">test_approval_expires (test_gateway.GatewayTest.test_approval_expires) ... ok</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">test_approval_is_single_use (test_gateway.GatewayTest.test_approval_is_single_use) ... ok</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">test_budget_exceeded (test_gateway.GatewayTest.test_budget_exceeded) ... ok</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">test_egress_allowlist_exact_host (test_gateway.GatewayTest.test_egress_allowlist_exact_host) ... ok</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">test_every_decision_is_audit_logged_with_reason (test_gateway.GatewayTest.test_every_decision_is_audit_logged_</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">  with_reason) ... ok</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">test_high_impact_requires_approval (test_gateway.GatewayTest.test_high_impact_requires_approval) ... ok</text>
+<text x="18" y="229" fill="#d6deeb" font-family="monospace" font-size="13">test_model_supplied_identity_is_stripped_session_wins (test_gateway.GatewayTest.test_model_supplied_identity_i</text>
+<text x="18" y="248" fill="#d6deeb" font-family="monospace" font-size="13">  s_stripped_session_wins) ... ok</text>
+<text x="18" y="267" fill="#d6deeb" font-family="monospace" font-size="13">test_rate_limit_sliding_window (test_gateway.GatewayTest.test_rate_limit_sliding_window) ... ok</text>
+<text x="18" y="286" fill="#d6deeb" font-family="monospace" font-size="13">test_schema_validation_type_range_length_unknown_and_malformed (test_gateway.GatewayTest.test_schema_validatio</text>
+<text x="18" y="305" fill="#d6deeb" font-family="monospace" font-size="13">  n_type_range_length_unknown_and_malformed) ... ok</text>
+<text x="18" y="324" fill="#d6deeb" font-family="monospace" font-size="13">test_tool_not_on_allowlist_is_blocked (test_gateway.GatewayTest.test_tool_not_on_allowlist_is_blocked) ... ok</text>
+<text x="18" y="343" fill="#d6deeb" font-family="monospace" font-size="13">test_unknown_tool_fails_closed (test_gateway.GatewayTest.test_unknown_tool_fails_closed) ... ok</text>
+<text x="18" y="362" fill="#d6deeb" font-family="monospace" font-size="13">----------------------------------------------------------------------</text>
+<text x="18" y="381" fill="#d6deeb" font-family="monospace" font-size="13">Ran 13 tests in 0.003s</text>
+<text x="18" y="400" fill="#d6deeb" font-family="monospace" font-size="13">OK</text></svg>
