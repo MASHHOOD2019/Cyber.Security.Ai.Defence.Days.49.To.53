@@ -81,6 +81,43 @@ cd day-51-agent-tool-gateway
 python3 -m unittest -v
 ```
 
+## Day 52 - Pre-Commit Secret Scanner
+
+[`day-52-secret-scanner/`](day-52-secret-scanner/) - hardcoded secrets
+are still the most common way credentials leak, and deleting the line
+afterwards does not un-leak them: rotation does. The cheap defence is
+catching the secret before the commit exists.
+
+Research basis: GitGuardian counted 28.65 million new hardcoded
+secrets in public GitHub commits in 2025 (up 34% year over year), with
+AI-service secrets up 81%, and most credentials leaked in 2022 still
+valid years later. Independent scanner benchmarks trace false positives
+mainly to generic regexes and weak entropy checks, which is why this
+scanner layers provider-shaped patterns first and entropy second.
+Sources: https://www.gitguardian.com/state-of-secrets-sprawl-report-2025
+and https://appsecsanta.com/research/secrets-sprawl-statistics
+
+Design: provider-shaped patterns (AWS, GitHub, Slack, Stripe, private
+key blocks, JWTs, connection-string passwords), generic assignments
+only when the value clears a Shannon-entropy threshold and is not a
+known placeholder, findings redacted and fingerprinted so the scanner
+never prints a full secret into CI logs, deduplication keeping the
+highest severity, and an allowlist whose entries carry a reason and an
+expiry date - an expired exception stops suppressing, so allowlists
+cannot quietly become permanent. Directory scans skip binaries, `.git`,
+and oversized files.
+
+13 unit tests pass. Test fixtures assemble fake secrets at runtime, so
+this repository itself contains no credential-shaped strings.
+
+![Day 52 actual test output](docs/screenshots/day-52-output.svg)
+
+```bash
+cd day-52-secret-scanner
+python3 -m unittest -v
+python3 secret_scanner.py /path/to/repo
+```
+
 ## Contributors
 
 - **Mashhood Ali** ([@MASHHOOD2019](https://github.com/MASHHOOD2019)) - author and maintainer.

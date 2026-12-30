@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="462" viewBox="0 0 980 462"><rect width="980" height="462" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 52 - Cyber.Security.Ai.Defence.Days.49.To.53 - actual test output</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">test_active_allowlist_suppresses (test_secret_scanner.AllowlistTests.test_active_allowlist_suppresses) ... ok</text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">test_expired_allowlist_stops_suppressing (test_secret_scanner.AllowlistTests.test_expired_allowlist_stops_supp</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">  ressing) ... ok</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">test_clean_code_no_findings (test_secret_scanner.PatternTests.test_clean_code_no_findings) ... ok</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">test_connection_string_password_detected_and_redacted (test_secret_scanner.PatternTests.test_connection_string</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">  _password_detected_and_redacted) ... ok</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">test_entropy_sanity (test_secret_scanner.PatternTests.test_entropy_sanity) ... ok</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">test_env_lookup_not_flagged (test_secret_scanner.PatternTests.test_env_lookup_not_flagged) ... ok</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">test_findings_sorted_critical_first (test_secret_scanner.PatternTests.test_findings_sorted_critical_first) ...</text>
+<text x="18" y="229" fill="#d6deeb" font-family="monospace" font-size="13">   ok</text>
+<text x="18" y="248" fill="#d6deeb" font-family="monospace" font-size="13">test_generic_high_entropy_assignment (test_secret_scanner.PatternTests.test_generic_high_entropy_assignment) .</text>
+<text x="18" y="267" fill="#d6deeb" font-family="monospace" font-size="13">  .. ok</text>
+<text x="18" y="286" fill="#d6deeb" font-family="monospace" font-size="13">test_line_numbers_and_dedupe (test_secret_scanner.PatternTests.test_line_numbers_and_dedupe) ... ok</text>
+<text x="18" y="305" fill="#d6deeb" font-family="monospace" font-size="13">test_low_entropy_assignment_ignored (test_secret_scanner.PatternTests.test_low_entropy_assignment_ignored) ...</text>
+<text x="18" y="324" fill="#d6deeb" font-family="monospace" font-size="13">   ok</text>
+<text x="18" y="343" fill="#d6deeb" font-family="monospace" font-size="13">test_placeholders_ignored (test_secret_scanner.PatternTests.test_placeholders_ignored) ... ok</text>
+<text x="18" y="362" fill="#d6deeb" font-family="monospace" font-size="13">test_provider_patterns_detected (test_secret_scanner.PatternTests.test_provider_patterns_detected) ... ok</text>
+<text x="18" y="381" fill="#d6deeb" font-family="monospace" font-size="13">test_directory_scan_skips_binary_and_git (test_secret_scanner.ScanPathsTests.test_directory_scan_skips_binary_</text>
+<text x="18" y="400" fill="#d6deeb" font-family="monospace" font-size="13">  and_git) ... ok</text>
+<text x="18" y="419" fill="#d6deeb" font-family="monospace" font-size="13">----------------------------------------------------------------------</text>
+<text x="18" y="438" fill="#d6deeb" font-family="monospace" font-size="13">Ran 13 tests in 0.004s</text>
+<text x="18" y="457" fill="#d6deeb" font-family="monospace" font-size="13">OK</text></svg>
