@@ -118,6 +118,45 @@ python3 -m unittest -v
 python3 secret_scanner.py /path/to/repo
 ```
 
+## Day 53 - Tamper-Evident Audit Log
+
+[`day-53-tamper-evident-audit-log/`](day-53-tamper-evident-audit-log/) -
+an audit log is only evidence if you can tell whether someone changed
+it. Each entry commits to the SHA-256 hash of the entry before it, so
+editing, deleting or reordering any past entry breaks every later link
+and the verifier names the first divergence.
+
+Research basis: NIST SP 800-92 describes log integrity checking by
+message digest, and SP 800-53 control AU-9 requires protecting audit
+information from modification and deletion, with AU-9(3) calling for
+cryptographic mechanisms. A hash chain extends file-level digests to
+individual events; it gives tamper evidence, not tamper proofing, so
+the head hash must be anchored somewhere the log writer cannot rewrite
+or a full-history rebuild stays internally consistent. Sources:
+https://aurima.software/articles/secrets/verify-audit-log-hash-chain
+and https://www.skovos.ai/guides/what-is-a-tamper-evident-audit-trail/
+
+Design: append-only JSON Lines, canonical encoding (sorted keys, tight
+separators) hashed so verification is stable across writers, contiguous
+sequence numbers and non-decreasing timestamps checked as well as the
+chain, fsync per entry, and a writer that verifies the existing log
+before appending and refuses to extend a broken chain - appending to
+tampered history would launder it. Credential-shaped detail keys are
+refused outright: secrets do not belong in audit logs. The verifier
+accepts an externally anchored head hash and entry count, which is what
+catches truncation and full rewrites.
+
+Tests: 14/14 unittest cases pass, breaking the log four ways (edit,
+delete, reorder, truncate/rewrite against the anchor).
+
+```bash
+cd day-53-tamper-evident-audit-log
+python3 -m unittest -v
+python3 audit_log.py /path/to/audit.jsonl <anchored-head-hash>
+```
+
+![Day 53 actual test output](docs/screenshots/day-53-output.svg)
+
 ## Contributors
 
 - **Mashhood Ali** ([@MASHHOOD2019](https://github.com/MASHHOOD2019)) - author and maintainer.
